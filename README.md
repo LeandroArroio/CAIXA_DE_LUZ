@@ -14,7 +14,7 @@
 
 Este objeto surge para facilitar o trabalho de stop motion dentro de uma caixa de luz, eliminando a necessidade de pegar no telemóvel ou disparar fotografias manualmente frame a frame — um processo que facilmente perde qualidade ou ritmo quando estamos a mexer na cena. Foi pensado para quem faz stop motion e precisa de concentrar toda a atenção no movimento das peças e na iluminação controlada da caixa, sem quebras constantes para acionar a câmara.
 
-A intenção é tornar o processo mais leve, contínuo e natural, provocando uma sensação de fluidez e liberdade de gesto: enquanto a mão está lá dentro a ajustar a cena, o sistema mantém-se em silêncio e não dispara; assim que a mão sai, a webcam ligada ao p5.js capta a fotografia sozinha.
+A intenção é tornar o processo mais leve, contínuo e natural, provocando uma sensação de fluidez e liberdade de gesto: enquanto a mão está lá dentro a ajustar a cena, o sistema mantém-se em silêncio e não dispara; assim que a mão sai, a webcam ligada ao p5.js capta a fotografia sozinha. ..
 
 ## b) Referências
 
