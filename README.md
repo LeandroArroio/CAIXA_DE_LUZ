@@ -22,7 +22,7 @@ A intenção é tornar o processo mais leve, contínuo e natural, provocando uma
 
 ## b) Referências
 
-- **[Autor / título da obra](https://www.frequenciamais.pt/product/caixa-de-luz-para-fotografia-e-video-box-foto-produto-luz-e-fundos-20x20)** 
+- **[Produto Luz](https://www.frequenciamais.pt/product/caixa-de-luz-para-fotografia-e-video-box-foto-produto-luz-e-fundos-20x20)** 
 
 — [Inicialmente tinhamos o conceito de caixa de luz só que acabou por não ter luz e apenas ser algo que detetasse a nossa mão e depois tirava fotografia sozinho ao tirar a mão, ou seja, algo mais simples.]
 
