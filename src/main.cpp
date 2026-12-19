@@ -1,4 +1,3 @@
-
 #include <Arduino.h>
 
 int led = 4;                // the pin that the LED is attached to
@@ -27,6 +26,7 @@ void loop(){
       
       if (state == HIGH){
         Serial.println("Motion stopped!");
+        Serial.println("SNAP");
         state = LOW;       // update variable state to LOW
     }
   }
