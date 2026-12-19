@@ -1,6 +1,6 @@
 # [Caixa de luz]
 
-> [Um objeto que deteta a presença da mão na cena com um sensor RCWL-0516 e, assim que esta sai, dispara automaticamente uma fotografia através de uma câmara externa ligada ao index, guardando-a diretamente no computador.]
+> [Um objeto que deteta a presença da mão na cena com um sensor RCWL-0516 e, assim que esta sai, dispara automaticamente uma fotografia através de uma câmara externa ligada ao index(chrome), guardando-a diretamente no computador.]
 
 ![Fotografia principal do protótipo](media/foto-principal.jpg)
 
@@ -126,11 +126,9 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 ## Registo do protótipo
 
-[Fotografias do protótipo e vídeo de demonstração (máx. 60 s).]
-
 ![Protótipo em uso](media/prototipo-01.jpg)
 
-**Vídeo:** [link para YouTube / Vimeo, ou ficheiro em `media/`]
+**Vídeo:** (https://youtu.be/g5uGwi2hKhA?si=v8qnIxg2SguE1NUD)
 
 ---
 
