@@ -16,11 +16,15 @@ Este objeto surge para facilitar o trabalho de stop motion dentro de uma caixa, 
 
 A intenção é tornar o processo mais leve, contínuo e natural, provocando uma sensação de fluidez e liberdade de gesto: enquanto a mão está lá dentro a ajustar a cena, o sistema mantém-se em silêncio e não dispara; assim que a mão sai, o sensor dá o sinal e a câmara externa ligada ao index capta a fotografia e faz o download automaticamente para o computador.
 
+*nota: é preferível abrir o index pelo explorador de ficheiros, na pasta camera, tem lá o link do chrome para poder usar a camera, e também para aquilo tirar fotografias sempre que a led apaga é preciso ativar uma definição que aparece segundos depois para permitir as transferencias automáticas.
+
 ---
 
 ## b) Referências
 
-- **[Autor / título da obra](https://link)** — [o que se retira desta referência]
+- **[Autor / título da obra](https://www.frequenciamais.pt/product/caixa-de-luz-para-fotografia-e-video-box-foto-produto-luz-e-fundos-20x20)** 
+
+— [Inicialmente tinhamos o conceito de caixa de luz só que acabou por não ter luz e apenas ser algo que detetasse a nossa mão e depois tirava fotografia sozinho ao tirar a mão, ou seja, algo mais simples.]
 
 ![Referência visual](media/referencia-01.jpg)
 
@@ -114,7 +118,9 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 ## e) Referências técnicas
 
-- **[Título do tutorial / projeto](https://randomnerdtutorials.com/arduino-rcwl-0516/)** — [utilzamos o código base do RCWL-o516 deste site e a partir deste alteramos partes para adaptar ao nosso trabalho]  
+- **[Arduino-Rcwl-0516](https://randomnerdtutorials.com/arduino-rcwl-0516/)** 
+
+— [utilzamos o código base do RCWL-o516 deste site e a partir deste alteramos partes para adaptar ao nosso trabalho]  
 
 ---
 
