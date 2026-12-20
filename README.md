@@ -12,6 +12,8 @@
 
 ## a) Conceito / Motivação
 
+![Canvas do projeto](media/canvas.png)
+
 Este objeto surge para facilitar o trabalho de stop motion dentro de uma caixa, eliminando a necessidade de pegar no telemóvel ou disparar fotografias manualmente frame a frame — um processo que facilmente perde ritmo e consistência quando estamos a mexer na cena. Foi pensado para quem faz stop motion e precisa de concentrar toda a atenção no movimento das peças, sem quebras constantes para acionar a câmara.
 
 A intenção é tornar o processo mais leve, contínuo e natural, provocando uma sensação de fluidez e liberdade de gesto: enquanto a mão está lá dentro a ajustar a cena, o sistema mantém-se em silêncio e não dispara; assim que a mão sai, o sensor dá o sinal e a câmara externa ligada ao index capta a fotografia e faz o download automaticamente para o computador.
@@ -54,8 +56,9 @@ A intenção é tornar o processo mais leve, contínuo e natural, provocando uma
 | Computador → Arduino (input) | Não há controlo inverso ativo no código atual | — |
 | Arduino → Computador (output) | Mensagens de estado e comando enviadas com `Serial.println()` a 9600 baud | `"Motion detected!"`, `"Motion stopped!"`, `"SNAP"` |
 
-- **Sketch p5.js:** [link para o repositório]
-- **GitHub Pages:** [link para a página]
+- **Sketch p5.js:** [[link para o repositório](https://github.com/LeandroArroio/CAIXA_DE_LUZ)]
+
+- **GitHub Pages:** [[link para a página](https://leandroarroio.github.io/CAIXA_DE_LUZ/)]
 
 ---
 
@@ -163,3 +166,4 @@ Foi utilizada IA (Gemini) como apoio na simplificação do fluxo web (`camera/in
 5. Clicar em **Connect Arduino (Serial)**, escolher a porta `COM` do Arduino (`9600` baud) e testar: ao passar a mão o LED acende e, quando o movimento cessa (`"SNAP"`), a foto é descarregada automaticamente em `.jpg` para a pasta **Downloads**.
 
 Guia completo: [Computação Física com Arduino](https://hacktoimprove.com/classes/Recursos/ComputacaoFisicaArduino/)
+
